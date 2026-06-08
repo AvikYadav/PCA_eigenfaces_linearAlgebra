@@ -45,7 +45,7 @@ Now the cloud of points is centered at the origin and we can ask purely about it
 Projecting a centered point onto a unit vector $\mathbf{w}$ gives the scalar $\mathbf{x}_c^{\top}\mathbf{w}$. The variance of all these projections is
 
 $$
-\operatorname{Var}(X_c\mathbf{w})
+\mathrm{Var}(X_c\mathbf{w})
 = \frac{1}{n-1}\,\lVert X_c\mathbf{w}\rVert^2
 = \mathbf{w}^{\top}\!\underbrace{\left(\frac{1}{n-1}X_c^{\top}X_c\right)}_{\displaystyle C}\!\mathbf{w}
 = \mathbf{w}^{\top} C\,\mathbf{w}.

@@ -1,0 +1,15 @@
+{
+  "title": "Eigenfaces",
+  "tagline": "PCA from scratch",
+  "shortSummary": "This project demystifies Principal Component Analysis (PCA) by building it from scratch using NumPy. It transforms the abstract math of covariance matrices and eigenvectors into a tangible, interactive Streamlit app. By applying the eigendecomposition pipeline to a dataset, it visually demonstrates how linear algebra compresses and recognizes human \"eigenfaces\".",
+  "github": {
+    "repoUrl": "https://github.com/AvikYadav/PCA_eigenfaces_linearAlgebra",
+    "coverImagePath": "images/cover.png",
+    "showcaseImagePath": "images/main.png"
+  },
+
+  "deployment": {
+    "isLive": false,
+    "liveUrl": ""
+  }
+}
